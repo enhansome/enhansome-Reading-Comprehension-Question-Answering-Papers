@@ -68,10 +68,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2024,
+            "open_issues": 2025,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39575,
+            "stars": 39591,
             "topics": [
               "ai",
               "machine-learning",
@@ -424,7 +424,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:59:35.280Z",
+    "last_updated": "2026-11-29T17:00:13.826Z",
     "original_repository_info": {
       "archived": false,
       "description": "Survey on Machine Reading Comprehension",
